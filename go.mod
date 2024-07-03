@@ -1,4 +1,4 @@
-module melodiasdk.io/api
+module cosmossdk.io/api
 
 go 1.20
 
